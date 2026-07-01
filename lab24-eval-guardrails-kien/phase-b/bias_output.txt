@@ -1,0 +1,5 @@
+[Position bias] run1 vs run2 (order-swapped) disagree: 2/30 = 6.7%
+[Length bias] B longer in 30/30 pairs
+[Length bias] B wins when longer: 15/30 = 50.0%
+[Length bias] avg len A=81.0 chars, avg len B=139.0 chars (1.72x)
+[Overall] winner_after_swap distribution: {'A': 9, 'B': 15, 'tie': 6}

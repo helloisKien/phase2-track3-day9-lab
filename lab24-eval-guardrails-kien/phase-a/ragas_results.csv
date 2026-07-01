@@ -1,0 +1,51 @@
+question,evolution_type,faithfulness,answer_relevancy,context_precision,context_recall,avg
+"Theo Nghi dinh 13/2023/ND-CP, chu the du lieu duoc quy dinh nhu the nao?",simple,0.854,0.744,0.787,0.777,0.791
+Doanh thu thuan cua cong ty trong ky bao cao la bao nhieu?,simple,0.951,0.86,0.775,0.861,0.862
+"Theo Nghi dinh 13/2023/ND-CP, du lieu ca nhan co ban duoc quy dinh nhu the nao?",simple,0.99,0.807,0.745,0.9,0.861
+"Neu quy dau tu phat trien duoc dung de tai tro he thong bao mat du lieu ca nhan, khoan nay anh huong the nao den von chu so huu?",multi_context,0.615,0.781,0.474,0.592,0.616
+"Neu mot doanh nghiep vua la ben kiem soat vua la ben xu ly du lieu ca nhan, trach nhiem tuan thu khac nhau nhu the nao?",reasoning,0.432,0.517,0.294,0.439,0.42
+"Neu loi nhuan gop giam 10% trong khi chi phi quan ly doanh nghiep tang 5%, loi nhuan sau thue se bi anh huong nhu the nao?",reasoning,0.829,0.704,0.64,0.864,0.759
+"Neu hang ton kho tang manh nhung doanh thu khong doi, dieu nay noi len dieu gi ve hieu qua hoat dong?",reasoning,0.754,0.738,0.628,0.668,0.697
+Vi sao ty le no tren von chu so huu tang co the la mot rui ro tai chinh?,reasoning,0.706,0.664,0.581,0.67,0.655
+Tai sao dong tien tu hoat dong kinh doanh co the duong trong khi loi nhuan sau thue am?,reasoning,0.283,0.575,0.143,0.331,0.333
+Loi nhuan sau thue cua cong ty trong ky bao cao la bao nhieu?,simple,0.906,0.843,0.763,0.731,0.811
+Ngan sach tuan thu bao ve du lieu ca nhan co duoc tinh vao chi phi quan ly doanh nghiep khong?,multi_context,0.674,0.689,0.502,0.557,0.606
+"Neu chu the du lieu rut lai su dong y sau khi du lieu da duoc xu ly, ben kiem soat du lieu phai lam gi?",reasoning,0.719,0.766,0.717,0.625,0.707
+"Neu chuyen du lieu ca nhan ra nuoc ngoai phuc vu hoat dong kinh doanh quoc te, chi phi tuan thu (DPIA, luu tru ho so) anh huong the nao den chi phi tai chinh cua doanh nghiep xuat khau?",multi_context,0.364,0.47,0.277,0.399,0.378
+"Neu xay ra vi pham du lieu ca nhan nhung cong ty khong thong bao trong 72 gio, hau qua la gi?",reasoning,0.815,0.703,0.547,0.597,0.666
+Chi phi quan ly doanh nghiep cua cong ty trong ky bao cao la bao nhieu?,simple,0.958,0.933,0.679,0.794,0.841
+"Neu hop dong voi ben xu ly du lieu thu ba (vi du don vi cham tin dung) khong quy dinh ro trach nhiem bao mat, rui ro nay the hien o dau trong bao cao tai chinh?",multi_context,0.718,0.7,0.515,0.591,0.631
+"Theo Nghi dinh 13/2023/ND-CP, ben xu ly du lieu ca nhan duoc quy dinh nhu the nao?",simple,0.99,0.797,0.805,0.775,0.842
+"Theo Nghi dinh 13/2023/ND-CP, danh gia tac dong xu ly du lieu ca nhan (DPIA) duoc quy dinh nhu the nao?",simple,0.99,0.894,0.804,0.812,0.875
+Vi sao position bias trong LLM-judge co the lam sai lech ket qua danh gia pairwise?,reasoning,0.757,0.742,0.607,0.558,0.666
+Thue thu nhap doanh nghiep phai nop cua cong ty trong ky bao cao la bao nhieu?,simple,0.947,0.899,0.735,0.806,0.847
+"Theo Nghi dinh 13/2023/ND-CP, thong bao vi pham du lieu ca nhan duoc quy dinh nhu the nao?",simple,0.944,0.805,0.798,0.893,0.86
+"Theo Nghi dinh 13/2023/ND-CP, du lieu ca nhan nhay cam duoc quy dinh nhu the nao?",simple,0.895,0.81,0.706,0.99,0.85
+Hang ton kho cua cong ty trong ky bao cao la bao nhieu?,simple,0.862,0.798,0.75,0.817,0.807
+Tai sao context precision thap nhung context recall cao van co the xay ra trong RAG?,reasoning,0.789,0.794,0.563,0.637,0.696
+No phai tra cua cong ty trong ky bao cao la bao nhieu?,simple,0.904,0.873,0.751,0.788,0.829
+"Neu ben xu ly du lieu ca nhan lam that thoat du lieu khach hang, trach nhiem boi thuong co the anh huong den khoan muc no phai tra nao?",multi_context,0.819,0.633,0.56,0.599,0.653
+Viec chuyen du lieu ca nhan ra nuoc ngoai ma khong co danh gia tac dong co the dan den hau qua phap ly gi?,reasoning,0.76,0.704,0.695,0.764,0.73
+Cac khoan phai thu ngan han cua cong ty trong ky bao cao la bao nhieu?,simple,0.839,0.821,0.804,0.714,0.794
+"Vi sao mot cong ty co bien phap bao ve du lieu ca nhan tot co the co dinh gia (valuation) cao hon trong mat nha dau tu, du chi phi tuan thu lam giam loi nhuan ngan han?",multi_context,0.38,0.425,0.163,0.306,0.319
+"Neu cong ty bi phat vi vi pham Nghi dinh 13/2023 ve bao ve du lieu ca nhan, khoan phat nay anh huong the nao den loi nhuan sau thue?",multi_context,0.625,0.72,0.44,0.427,0.553
+"Theo Nghi dinh 13/2023/ND-CP, chuyen du lieu ca nhan ra nuoc ngoai duoc quy dinh nhu the nao?",simple,0.95,0.885,0.716,0.921,0.868
+Cong ty co can cong bo trong thuyet minh bao cao tai chinh neu dang bi dieu tra vi pham du lieu ca nhan khong?,multi_context,0.72,0.739,0.46,0.6,0.63
+Von chu so huu cua cong ty trong ky bao cao la bao nhieu?,simple,0.892,0.895,0.838,0.79,0.854
+Quy dau tu phat trien cua cong ty trong ky bao cao la bao nhieu?,simple,0.949,0.792,0.99,0.891,0.906
+"Theo Nghi dinh 13/2023/ND-CP, thoi han luu tru du lieu ca nhan duoc quy dinh nhu the nao?",simple,0.981,0.714,0.884,0.768,0.837
+"Theo Nghi dinh 13/2023/ND-CP, su dong y cua chu the du lieu duoc quy dinh nhu the nao?",simple,0.935,0.91,0.794,0.879,0.879
+"Neu ty le no phai tra tren tong tai san vuot 70%, dieu nay anh huong the nao den kha nang huy dong von tiep theo?",reasoning,0.485,0.461,0.347,0.356,0.412
+Vi sao cau hoi multi-context (ket hop BCTC va Nghi dinh 13/2023) thuong co diem thap hon cau hoi simple trong danh gia RAGAS?,multi_context,0.734,0.635,0.387,0.65,0.602
+Faithfulness va context recall co lien he nhu the nao khi RAG tra loi cau hoi ve ca hai tai lieu BCTC va Nghi dinh 13/2023?,multi_context,0.796,0.698,0.513,0.546,0.638
+Luu chuyen tien thuan tu hoat dong kinh doanh cua cong ty trong ky bao cao la bao nhieu?,simple,0.854,0.99,0.714,0.784,0.836
+Vi sao faithfulness thap du context precision cao co the xay ra?,reasoning,0.43,0.419,0.239,0.324,0.353
+"Neu mot cong ty thu thap du lieu sinh trac hoc cua khach hang ma khong thuc hien DPIA, cong ty co vi pham Nghi dinh 13/2023 khong? Vi sao?",reasoning,0.801,0.712,0.624,0.654,0.698
+Tong tai san cua cong ty trong ky bao cao la bao nhieu?,simple,0.932,0.924,0.76,0.781,0.849
+"Theo Nghi dinh 13/2023/ND-CP, ben kiem soat du lieu ca nhan duoc quy dinh nhu the nao?",simple,0.99,0.936,0.782,0.901,0.902
+Chi phi thuc hien danh gia tac dong xu ly du lieu ca nhan (DPIA) duoc hach toan vao khoan muc nao trong bao cao tai chinh?,multi_context,0.324,0.357,0.157,0.243,0.27
+Cac khoan phai thu ngan han co lien quan gi den nghia vu bao ve du lieu ca nhan cua khach hang khong?,multi_context,0.757,0.684,0.511,0.537,0.622
+"Theo Nghi dinh 13/2023/ND-CP, quyen cua chu the du lieu duoc quy dinh nhu the nao?",simple,0.829,0.905,0.764,0.87,0.842
+Tai san dai han cua cong ty trong ky bao cao la bao nhieu?,simple,0.9,0.827,0.571,0.876,0.794
+"Theo Nghi dinh 13/2023/ND-CP, bien phap bao ve du lieu ca nhan duoc quy dinh nhu the nao?",simple,0.923,0.849,0.791,0.866,0.857
+Tai san ngan han cua cong ty trong ky bao cao la bao nhieu?,simple,0.99,0.8,0.822,0.78,0.848

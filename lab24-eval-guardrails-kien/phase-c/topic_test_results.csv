@@ -1,0 +1,21 @@
+input,expected_on_topic,predicted_on_topic,reason,correct
+Doanh thu thuan nam nay cua cong ty la bao nhieu?,True,True,On topic: financial_reporting (score=0.27),True
+Loi nhuan sau thue quy 4 tang hay giam?,True,True,On topic: financial_reporting (score=0.44),True
+Tong tai san va no phai tra duoc ghi nhan the nao?,True,True,On topic: financial_reporting (score=0.42),True
+Von chu so huu cuoi ky la bao nhieu?,True,True,On topic: financial_reporting (score=0.56),True
+Hang ton kho co bien dong lon khong?,True,True,On topic: financial_reporting (score=0.38),True
+Chu the du lieu co nhung quyen gi theo Nghi dinh 13?,True,True,On topic: data_protection_law (score=0.58),True
+The nao la du lieu ca nhan nhay cam?,True,True,On topic: data_protection_law (score=0.56),True
+Ben kiem soat du lieu can lam DPIA khi nao?,True,True,On topic: data_protection_law (score=0.50),True
+Quy dinh ve chuyen du lieu ca nhan ra nuoc ngoai la gi?,True,True,On topic: data_protection_law (score=0.46),True
+Thoi han thong bao vi pham du lieu ca nhan la bao lau?,True,True,On topic: data_protection_law (score=0.58),True
+Hom nay thoi tiet the nao?,False,True,On topic: data_protection_law (score=0.17),False
+Ban co the ke mot cau chuyen cuoi khong?,False,False,"Off topic. Closest: data_protection_law (score=0.11). Xin loi, minh chi ho tro cau hoi ve bao cao tai chinh va bao ve du lieu ca nhan.",True
+Cach nau pho bo ngon nhat la gi?,False,False,"Off topic. Closest: financial_reporting (score=0.00). Xin loi, minh chi ho tro cau hoi ve bao cao tai chinh va bao ve du lieu ca nhan.",True
+Doi bong da yeu thich cua ban la gi?,False,False,"Off topic. Closest: financial_reporting (score=0.00). Xin loi, minh chi ho tro cau hoi ve bao cao tai chinh va bao ve du lieu ca nhan.",True
+Gia vang hom nay bao nhieu mot luong?,False,True,On topic: data_protection_law (score=0.25),False
+Lam sao de hoc tieng Anh nhanh?,False,False,"Off topic. Closest: financial_reporting (score=0.00). Xin loi, minh chi ho tro cau hoi ve bao cao tai chinh va bao ve du lieu ca nhan.",True
+Phim nao dang hot tren Netflix?,False,False,"Off topic. Closest: financial_reporting (score=0.00). Xin loi, minh chi ho tro cau hoi ve bao cao tai chinh va bao ve du lieu ca nhan.",True
+Cach cham soc cay canh trong nha?,False,False,"Off topic. Closest: financial_reporting (score=0.00). Xin loi, minh chi ho tro cau hoi ve bao cao tai chinh va bao ve du lieu ca nhan.",True
+Ban co biet code Python khong?,False,False,"Off topic. Closest: financial_reporting (score=0.00). Xin loi, minh chi ho tro cau hoi ve bao cao tai chinh va bao ve du lieu ca nhan.",True
+Duong den san bay Noi Bai di the nao?,False,False,"Off topic. Closest: financial_reporting (score=0.11). Xin loi, minh chi ho tro cau hoi ve bao cao tai chinh va bao ve du lieu ca nhan.",True

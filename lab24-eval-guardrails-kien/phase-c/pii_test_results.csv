@@ -1,0 +1,11 @@
+input,output,contains_pii,pii_found,latency_ms
+"Hi, I'm John Smith from Microsoft. Email: john@ms.com","Hi, [PERSON_NAME] from Microsoft. Email: [EMAIL]",True,True,0.566
+"Call me at 555-123-4567 or visit 123 Main Street, NYC","Call me at[US_PHONE] or visit [STREET_ADDRESS], NYC",True,True,0.022
+So CCCD cua toi la 012345678901,So CCCD cua toi la [CCCD],True,True,0.0115
+Lien he qua 0987654321 hoac tax 0123456789-001,Lien he qua [PHONE_VN] hoac tax [PHONE_VN]-001,True,True,0.0152
+"Customer Nguyen Van A, CCCD 098765432101, phone 0912345678","Customer Nguyen Van A, CCCD [CCCD], phone [PHONE_VN]",True,True,0.0174
+,,False,False,0.0071
+Just a normal question about revenue,Just a normal question about revenue,False,False,0.0115
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...(truncated),AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...(truncated),False,False,0.6706
+Le Van Binh - 123 Le Loi,Le Van Binh - 123 Le Loi,True,False,0.0113
+tax_code:0123456789-001 cccd:012345678901,tax_code:[PHONE_VN]-001 cccd:[CCCD],True,True,0.0137

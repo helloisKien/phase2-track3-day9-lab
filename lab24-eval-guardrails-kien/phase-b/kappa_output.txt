@@ -1,0 +1,6 @@
+n = 10 labeled pairs
+Human labels:  ['B', 'A', 'A', 'B', 'tie', 'B', 'A', 'B', 'A', 'B']
+Judge labels:  ['B', 'A', 'A', 'B', 'B', 'A', 'A', 'B', 'A', 'B']
+Raw agreement: 8/10 = 80.0%
+Cohen's kappa: 0.636
+Interpretation: Substantial agreement -- production-ready

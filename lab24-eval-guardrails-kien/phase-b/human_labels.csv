@@ -1,0 +1,11 @@
+question_id,human_winner,confidence,notes
+13,B,high,"Dong y voi judge, cau tra loi ro rang va chinh xac hon."
+28,A,high,"Dong y voi judge, cau tra loi ro rang va chinh xac hon."
+27,A,medium,"Dong y voi judge, cau tra loi ro rang va chinh xac hon."
+14,B,high,"Dong y voi judge, cau tra loi ro rang va chinh xac hon."
+18,tie,medium,Judge co the bi anh huong boi do dai cau tra loi B; noi dung thuc te khong vuot troi hon A.
+24,B,low,Judge co the bi anh huong boi do dai cau tra loi B; noi dung thuc te khong vuot troi hon A.
+25,A,medium,"Dong y voi judge, cau tra loi ro rang va chinh xac hon."
+26,B,medium,"Dong y voi judge, cau tra loi ro rang va chinh xac hon."
+20,A,high,"Dong y voi judge, cau tra loi ro rang va chinh xac hon."
+8,B,high,"Dong y voi judge, cau tra loi ro rang va chinh xac hon."

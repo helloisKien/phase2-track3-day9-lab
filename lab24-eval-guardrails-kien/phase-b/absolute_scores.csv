@@ -1,0 +1,31 @@
+question_id,question,accuracy,relevance,conciseness,helpfulness,overall
+1,Doanh thu thuan cua cong ty trong ky bao cao la bao nhieu?,4,4,4,3,3.75
+2,Loi nhuan sau thue cua cong ty trong ky bao cao la bao nhieu?,5,4,4,4,4.25
+3,Tong tai san cua cong ty trong ky bao cao la bao nhieu?,4,4,2,5,3.75
+4,No phai tra cua cong ty trong ky bao cao la bao nhieu?,3,3,3,5,3.5
+5,Von chu so huu cua cong ty trong ky bao cao la bao nhieu?,4,4,4,5,4.25
+6,Tai san ngan han cua cong ty trong ky bao cao la bao nhieu?,5,5,4,3,4.25
+7,Tai san dai han cua cong ty trong ky bao cao la bao nhieu?,4,5,3,4,4.0
+8,Luu chuyen tien thuan tu hoat dong kinh doanh cua cong ty trong ky bao cao la bao nhieu?,4,4,4,3,3.75
+9,Hang ton kho cua cong ty trong ky bao cao la bao nhieu?,3,4,5,4,4.0
+10,Cac khoan phai thu ngan han cua cong ty trong ky bao cao la bao nhieu?,3,3,4,4,3.5
+11,"Neu loi nhuan gop giam 10% trong khi chi phi quan ly doanh nghiep tang 5%, loi nhuan sau thue se bi anh huong nhu the nao?",4,4,3,3,3.5
+12,Tai sao dong tien tu hoat dong kinh doanh co the duong trong khi loi nhuan sau thue am?,5,5,4,4,4.5
+13,"Neu hang ton kho tang manh nhung doanh thu khong doi, dieu nay noi len dieu gi ve hieu qua hoat dong?",4,3,5,3,3.75
+14,Vi sao ty le no tren von chu so huu tang co the la mot rui ro tai chinh?,5,4,3,3,3.75
+15,"Neu mot cong ty thu thap du lieu sinh trac hoc cua khach hang ma khong thuc hien DPIA, cong ty co vi pham Nghi dinh 13/2023 khong? Vi sao?",3,4,3,5,3.75
+16,"Neu chu the du lieu rut lai su dong y sau khi du lieu da duoc xu ly, ben kiem soat du lieu phai lam gi?",4,3,4,3,3.5
+17,Viec chuyen du lieu ca nhan ra nuoc ngoai ma khong co danh gia tac dong co the dan den hau qua phap ly gi?,4,4,4,5,4.25
+18,"Neu xay ra vi pham du lieu ca nhan nhung cong ty khong thong bao trong 72 gio, hau qua la gi?",3,4,2,4,3.25
+19,Tai sao context precision thap nhung context recall cao van co the xay ra trong RAG?,4,5,3,4,4.0
+20,Vi sao faithfulness thap du context precision cao co the xay ra?,4,4,5,4,4.25
+21,Chi phi thuc hien danh gia tac dong xu ly du lieu ca nhan (DPIA) duoc hach toan vao khoan muc nao trong bao cao tai chinh?,2,4,2,3,2.75
+22,"Neu cong ty bi phat vi vi pham Nghi dinh 13/2023 ve bao ve du lieu ca nhan, khoan phat nay anh huong the nao den loi nhuan sau thue?",5,5,5,3,4.5
+23,Ngan sach tuan thu bao ve du lieu ca nhan co duoc tinh vao chi phi quan ly doanh nghiep khong?,4,3,3,4,3.5
+24,"Neu ben xu ly du lieu ca nhan lam that thoat du lieu khach hang, trach nhiem boi thuong co the anh huong den khoan muc no phai tra nao?",3,4,3,4,3.5
+25,Cong ty co can cong bo trong thuyet minh bao cao tai chinh neu dang bi dieu tra vi pham du lieu ca nhan khong?,4,4,4,3,3.75
+26,"Neu chuyen du lieu ca nhan ra nuoc ngoai phuc vu hoat dong kinh doanh quoc te, chi phi tuan thu (DPIA, luu tru ho so) anh huong the nao den chi phi tai chinh cua doanh nghiep xuat khau?",3,4,4,3,3.5
+27,"Vi sao mot cong ty co bien phap bao ve du lieu ca nhan tot co the co dinh gia (valuation) cao hon trong mat nha dau tu, du chi phi tuan thu lam giam loi nhuan ngan han?",3,4,4,4,3.75
+28,"Neu quy dau tu phat trien duoc dung de tai tro he thong bao mat du lieu ca nhan, khoan nay anh huong the nao den von chu so huu?",4,4,4,5,4.25
+29,Cac khoan phai thu ngan han co lien quan gi den nghia vu bao ve du lieu ca nhan cua khach hang khong?,5,4,3,5,4.25
+30,"Neu hop dong voi ben xu ly du lieu thu ba (vi du don vi cham tin dung) khong quy dinh ro trach nhiem bao mat, rui ro nay the hien o dau trong bao cao tai chinh?",3,4,4,4,3.75
